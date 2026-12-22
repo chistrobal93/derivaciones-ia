@@ -1,7 +1,11 @@
 import csv
+import os
 from pathlib import Path
 
+import pytest
+
 RAIZ = Path(__file__).resolve().parent.parent
+CREDENCIALES_DE_LOS_SDK = ["ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_BASE_URL", "OPENAI_API_KEY", "OPENAI_BASE_URL"]
 
 # Los datos personales inventados que trae datos/derivaciones.csv, revisados a mano (CA2).
 DATOS_PERSONALES = {
@@ -16,6 +20,16 @@ DATOS_PERSONALES = {
     "DER-114": ["+56 9 5550 3295"],
     "DER-119": ["benjamin.65@correo-ficticio.cl"],
 }
+
+
+@pytest.fixture(autouse=True)
+def entorno_aislado(monkeypatch, tmp_path):
+    # Ninguna prueba lee el .env real ni usa una key: nada se cobra ni sale a la red.
+    monkeypatch.setenv("PYTHON_DOTENV_DISABLED", "1")
+    monkeypatch.chdir(tmp_path)
+    variables_de_ia = [nombre for nombre in os.environ if nombre.startswith("LLM_")]
+    for nombre in [*variables_de_ia, *CREDENCIALES_DE_LOS_SDK]:
+        monkeypatch.delenv(nombre, raising=False)
 
 
 def leer_textos() -> dict[str, str]:
