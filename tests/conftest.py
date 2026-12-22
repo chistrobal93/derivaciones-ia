@@ -1,4 +1,5 @@
 import csv
+import json
 import os
 from pathlib import Path
 
@@ -21,6 +22,8 @@ DATOS_PERSONALES = {
     "DER-119": ["benjamin.65@correo-ficticio.cl"],
 }
 
+TEXTO_URGENTE = "Dolor torácico opresivo en reposo desde hace dos horas, con sudoración y náuseas."
+
 
 @pytest.fixture(autouse=True)
 def entorno_aislado(monkeypatch, tmp_path):
@@ -35,3 +38,18 @@ def entorno_aislado(monkeypatch, tmp_path):
 def leer_textos() -> dict[str, str]:
     with (RAIZ / "datos" / "derivaciones.csv").open(encoding="utf-8-sig", newline="") as archivo:
         return {fila["derivacion_id"]: fila["texto"] for fila in csv.DictReader(archivo)}
+
+
+def respuesta_valida(**cambios) -> str:
+    respuesta = {
+        "citas": ["dolor torácico opresivo"],
+        "signos_alarma_presentes": ["dolor torácico opresivo con sudoración"],
+        "signos_negados": [],
+        "especialidad": "Cardiología",
+        "urgencia": "Urgente",
+        "confianza": "alta",
+        "explicacion": "Urgente por «dolor torácico opresivo» en reposo con sudoración y náuseas.",
+        "motivo_revision": None,
+    }
+    respuesta.update(cambios)
+    return json.dumps(respuesta, ensure_ascii=False)
