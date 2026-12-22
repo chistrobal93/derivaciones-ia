@@ -1,5 +1,6 @@
 import csv
 import io
+import json
 from pathlib import Path
 
 from .modelos import COLUMNAS_SALIDA, PropuestaClasificacion
@@ -48,6 +49,21 @@ def leer_derivaciones(ruta: Path) -> tuple[list[str], list[dict[str, str]]]:
         fila["derivacion_id"] = derivacion_id or f"FILA-{numero:03d}"
 
     return columnas, filas
+
+
+def leer_filas_por_id(ruta: Path) -> dict[str, dict[str, str]]:
+    _, filas = leer_csv(ruta)
+    filas_con_id = [fila for fila in filas if fila.get("derivacion_id", "").strip()]
+    return {fila["derivacion_id"].strip(): fila for fila in filas_con_id}
+
+
+def leer_propuestas_detalladas(ruta: Path) -> dict[str, dict]:
+    if not ruta.exists():
+        return {}
+
+    lineas = ruta.read_text(encoding="utf-8").splitlines()
+    registros = [json.loads(linea) for linea in lineas if linea.strip()]
+    return {registro["derivacion_id"]: registro for registro in registros}
 
 
 def escribir_csv(ruta: Path, columnas: list[str], filas: list[dict]) -> None:

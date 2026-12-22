@@ -9,6 +9,7 @@ from dotenv import load_dotenv
 from .archivos import ErrorDeArchivo, escribir_csv, escribir_propuestas, leer_csv, leer_derivaciones
 from .clasificador import MOTIVO_MODO_RESPALDO, Clasificador, proponer_con_regla_simple
 from .config import ConfigIA, ErrorDeConfiguracion, leer_config
+from .evaluacion import carpetas_de_sistemas, evaluar
 from .modelos import PropuestaClasificacion
 from .privacidad import TIPOS_DE_DATO, TextoOculto, ocultar_datos_personales
 from .prompt import VERSION_PROMPT
@@ -206,6 +207,28 @@ def _listar_conteo(conteo: Counter) -> str:
     return ", ".join(f"{valor} {cantidad}" for valor, cantidad in conteo.most_common())
 
 
+def comando_evaluar(argumentos: argparse.Namespace) -> int:
+    carpetas = argumentos.sistemas or carpetas_de_sistemas(argumentos.raiz)
+    if not carpetas:
+        print(f"No hay resultados que evaluar en {argumentos.raiz}.", file=sys.stderr)
+        return 1
+
+    metricas_por_sistema = evaluar(
+        carpetas, argumentos.etiquetas, argumentos.dificultad, argumentos.casos_borde, argumentos.informe
+    )
+
+    for metricas in metricas_por_sistema:
+        casos = metricas.casos
+        print(
+            f"{metricas.sistema}: urgentes seguras {metricas.urgentes_seguras}/{metricas.urgentes}, "
+            f"Urgente->Regular {metricas.urgente_a_regular}, revision humana {metricas.revision_humana}/{casos}, "
+            f"urgencia exacta {metricas.urgencia_correcta}/{casos}, "
+            f"especialidad exacta {metricas.especialidad_correcta}/{casos}"
+        )
+    print(f"Informe: {argumentos.informe}")
+    return 0
+
+
 def entero_positivo(texto: str) -> int:
     try:
         valor = int(texto)
@@ -248,6 +271,15 @@ def construir_parser() -> argparse.ArgumentParser:
         "--limite", type=entero_positivo, help="Procesa solo las primeras N filas (para una prueba corta)."
     )
     parser_clasificar.set_defaults(funcion=comando_clasificar)
+
+    parser_evaluar = comandos.add_parser("evaluar", help="Compara los sistemas contra las etiquetadas.")
+    parser_evaluar.add_argument("sistemas", nargs="*", type=Path, help="Carpetas con salida.csv.")
+    parser_evaluar.add_argument("--raiz", type=Path, default=Path("resultados/sistemas"))
+    parser_evaluar.add_argument("--etiquetas", type=Path, default=Path("datos/etiquetas.csv"))
+    parser_evaluar.add_argument("--dificultad", type=Path, default=Path("evaluacion/dificultad.csv"))
+    parser_evaluar.add_argument("--casos-borde", type=Path, default=Path("evaluacion/casos_borde.csv"))
+    parser_evaluar.add_argument("--informe", type=Path, default=Path("resultados/evaluacion.md"))
+    parser_evaluar.set_defaults(funcion=comando_evaluar)
 
     return parser
 
