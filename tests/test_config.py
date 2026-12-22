@@ -1,5 +1,8 @@
+import os
+
 import pytest
 
+from derivaciones.cli import cargar_entorno
 from derivaciones.config import ErrorDeConfiguracion, leer_config
 
 
@@ -74,3 +77,34 @@ def test_un_modelo_sin_precio_conocido_no_inventa_costo():
 def test_valores_invalidos_son_errores_de_configuracion(variables):
     with pytest.raises(ErrorDeConfiguracion):
         leer_config(variables)
+
+
+def test_cargar_entorno_lee_el_env_de_la_carpeta_sin_pisar_variables(tmp_path, monkeypatch):
+    monkeypatch.delenv("PYTHON_DOTENV_DISABLED")
+    monkeypatch.setenv("LLM_PROVIDER", "anthropic")
+    (tmp_path / ".env").write_text("LLM_PROVIDER=ollama\nLLM_MODEL=modelo-del-env\n", encoding="utf-8")
+
+    try:
+        se_cargo = cargar_entorno(tmp_path)
+        config = leer_config()
+    finally:
+        # load_dotenv escribe directo en os.environ, sin pasar por monkeypatch.
+        os.environ.pop("LLM_MODEL", None)
+
+    assert se_cargo
+    assert (config.proveedor, config.modelo) == ("anthropic", "modelo-del-env")
+
+
+def test_cargar_entorno_no_busca_en_carpetas_superiores(tmp_path, monkeypatch):
+    monkeypatch.delenv("PYTHON_DOTENV_DISABLED")
+    (tmp_path / ".env").write_text("LLM_MODEL=de-la-carpeta-superior\n", encoding="utf-8")
+    subcarpeta = tmp_path / "proyecto"
+    subcarpeta.mkdir()
+
+    assert not cargar_entorno(subcarpeta)
+
+
+def test_python_dotenv_disabled_desactiva_la_lectura(tmp_path):
+    (tmp_path / ".env").write_text("LLM_MODEL=no-debe-leerse\n", encoding="utf-8")
+
+    assert not cargar_entorno(tmp_path)
