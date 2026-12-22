@@ -1,0 +1,4 @@
+sistema,casos,urgentes,urgentes_seguras,urgente_a_regular,revision_humana,urgencia_correcta,especialidad_correcta,subestimadas,sobreestimadas,filas_procesadas,respaldos,llamadas_ia,tokens_entrada,tokens_salida,costo_total_usd,costo_medio_usd,latencia_media_ms
+Regla simple,40,8,5,3,0,26,37,11,3,120,0,0,0,0,,,
+Respaldo seguro,40,8,8,0,28,9,37,0,3,120,120,0,0,0,,,
+IA: Claude Haiku 5.5,40,8,8,0,0,40,39,0,0,120,1,126,300873,39701,0.049937800000000004,0.00041614833333333335,1905.35

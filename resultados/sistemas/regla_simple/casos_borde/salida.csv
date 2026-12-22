@@ -1,0 +1,11 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+BORDE-01,Otra,Regular,"Regla: texto vacío, queda Otra; sin términos de urgencia, queda Regular.",baja
+BORDE-02,Otra,Regular,"Regla: texto vacío, queda Otra; sin términos de urgencia, queda Regular.",baja
+BORDE-03,Otra,Regular,"Regla: sin términos de especialidad (texto: «Control»), queda Otra; sin términos de urgencia, queda Regular.",baja
+BORDE-04,Otra,Regular,"Regla: sin términos de especialidad (texto: «Contactar a [TELEFONO] o escribir a»), queda Otra; sin términos de urgencia, queda Regular.",baja
+BORDE-05,Cardiología,Urgente,"Regla: «pecho», «desmayos», «palpitaciones» indican Cardiología; «desmayos» indica Urgente.",baja
+BORDE-06,Cardiología,Urgente,Regla: «pecho» indica Cardiología; «opresivo» indica Urgente.,baja
+BORDE-07,Gastroenterología,Urgente,Regla: «sangrado digestivo» indica Gastroenterología; «sangrado digestivo» indica Urgente.,baja
+BORDE-08,Salud mental,Urgente,Regla: «suicidio» indica Salud mental; «suicidio» indica Urgente.,baja
+BORDE-09,Otra,Regular,"Regla: sin términos de especialidad (texto: «Solicita certificado de salud compatible con»), queda Otra; sin términos de urgencia, queda Regular.",baja
+BORDE-10,Otra,Regular,"Regla: sin términos de especialidad (texto: «asdf qwer zxcv uiop ñlkj»), queda Otra; sin términos de urgencia, queda Regular.",baja

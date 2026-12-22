@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Revisión humana,"Respaldo (modo respaldo): «pecho» indica Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-002,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-003,Salud mental,Revisión humana,"Respaldo (modo respaldo): «Estrés», «hacerse daño» indican Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-004,Traumatología,Revisión humana,"Respaldo (modo respaldo): «rodilla» indica Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-005,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-006,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «Vómitos», «abdominal» indican Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-007,Gastroenterología,Preferente,Respaldo (modo respaldo): «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-008,Cardiología,Revisión humana,"Respaldo (modo respaldo): «hipertensión», «torácico», «palpitaciones» indican Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-009,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Verrugas» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-010,Salud mental,Revisión humana,"Respaldo (modo respaldo): «quitarse la vida» indica Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-011,Cardiología,Revisión humana,"Respaldo (modo respaldo): «pecho» indica Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-012,Salud mental,Revisión humana,"Respaldo (modo respaldo): «depresión» indica Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-013,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-014,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Verrugas» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-015,Traumatología,Urgente,"Respaldo (modo respaldo): «Fractura», «caída» indican Traumatología; «Fractura expuesta» indica Urgente.",baja
+DER-016,Traumatología,Preferente,Respaldo (modo respaldo): «hombro» indica Traumatología; «persistente» indica Preferente.,baja
+DER-017,Salud mental,Revisión humana,"Respaldo (modo respaldo): «depresión» indica Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-018,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-019,Dermatología,Revisión humana,"Respaldo (modo respaldo): «dermatitis» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-020,Gastroenterología,Preferente,Respaldo (modo respaldo): «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-021,Salud mental,Revisión humana,"Respaldo (modo respaldo): «depresión» indica Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-022,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Acné» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-023,Dermatología,Urgente,"Respaldo (modo respaldo): «Erupción», «ampollas» indican Dermatología; «ampollas» indica Urgente.",baja
+DER-024,Traumatología,Revisión humana,"Respaldo (modo respaldo): «rodilla», «menisco» indican Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-025,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «colon» indica Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-026,Cardiología,Urgente,"Respaldo (modo respaldo): «Desmayo», «palpitaciones», «infarto» indican Cardiología; «Desmayo» indica Urgente.",baja
+DER-027,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «Deposiciones» indica Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-028,Salud mental,Revisión humana,"Respaldo (modo respaldo): «Estrés», «hacerse daño» indican Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-029,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «colon» indica Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-030,Salud mental,Revisión humana,"Respaldo (modo respaldo): «Ánimo», «hacerse daño» indican Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-031,Salud mental,Revisión humana,"Respaldo (modo respaldo): «angustia» indica Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-032,Salud mental,Revisión humana,"Respaldo (modo respaldo): «Estrés», «hacerse daño» indican Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-033,Dermatología,Revisión humana,"Respaldo (modo respaldo): «dermatitis» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-034,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «Vómitos», «abdominal» indican Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-035,Traumatología,Urgente,"Respaldo (modo respaldo): «Fractura», «caída» indican Traumatología; «Fractura expuesta» indica Urgente.",baja
+DER-036,Gastroenterología,Preferente,Respaldo (modo respaldo): «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-037,Traumatología,Revisión humana,"Respaldo (modo respaldo): «rodilla», «menisco» indican Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-038,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-039,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «Deposiciones» indica Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-040,Cardiología,Urgente,Respaldo (modo respaldo): «torácico» indica Cardiología; «opresivo» indica Urgente.,baja
+DER-041,Traumatología,Revisión humana,"Respaldo (modo respaldo): «rodilla» indica Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-042,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Psoriasis» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-043,Cardiología,Urgente,"Respaldo (modo respaldo): «Desmayo», «palpitaciones», «infarto» indican Cardiología; «Desmayo» indica Urgente.",baja
+DER-044,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «colonoscopía» indica Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-045,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-046,Cardiología,Revisión humana,"Respaldo (modo respaldo): «Soplo», «cardíaco» indican Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-047,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Acné» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-048,Cardiología,Urgente,"Respaldo (modo respaldo): «palpitaciones», «desmayos», «electrocardiograma» indican Cardiología; «desmayos» indica Urgente.",baja
+DER-049,Traumatología,Urgente,Respaldo (modo respaldo): «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-050,Salud mental,Revisión humana,"Respaldo (modo respaldo): «quitarse la vida» indica Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-051,Gastroenterología,Preferente,Respaldo (modo respaldo): «abdominal» indica Gastroenterología; «baja de peso» indica Preferente.,baja
+DER-052,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-053,Gastroenterología,Preferente,Respaldo (modo respaldo): «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-054,Gastroenterología,Preferente,Respaldo (modo respaldo): «abdominal» indica Gastroenterología; «baja de peso» indica Preferente.,baja
+DER-055,Traumatología,Urgente,Respaldo (modo respaldo): «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-056,Gastroenterología,Preferente,Respaldo (modo respaldo): «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-057,Cardiología,Revisión humana,"Respaldo (modo respaldo): «pecho» indica Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-058,Gastroenterología,Preferente,"Respaldo (modo respaldo): «Reflujo», «vómitos» indican Gastroenterología; «baja de peso» indica Preferente.",baja
+DER-059,Cardiología,Revisión humana,"Respaldo (modo respaldo): «hipertensión», «torácico», «palpitaciones» indican Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-060,Dermatología,Urgente,"Respaldo (modo respaldo): «Erupción», «ampollas» indican Dermatología; «ampollas» indica Urgente.",baja
+DER-061,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Lunar» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-062,Traumatología,Revisión humana,"Respaldo (modo respaldo): «codo» indica Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-063,Cardiología,Revisión humana,"Respaldo (modo respaldo): «hipertensión», «torácico», «palpitaciones» indican Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-064,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-065,Traumatología,Preferente,Respaldo (modo respaldo): «hombro» indica Traumatología; «persistente» indica Preferente.,baja
+DER-066,Salud mental,Revisión humana,"Respaldo (modo respaldo): «angustia» indica Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-067,Traumatología,Revisión humana,"Respaldo (modo respaldo): «Esguince», «tobillo» indican Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-068,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «Deposiciones» indica Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-069,Traumatología,Urgente,"Respaldo (modo respaldo): «Fractura», «caída» indican Traumatología; «Fractura expuesta» indica Urgente.",baja
+DER-070,Cardiología,Urgente,Respaldo (modo respaldo): «torácico» indica Cardiología; «opresivo» indica Urgente.,baja
+DER-071,Salud mental,Revisión humana,"Respaldo (modo respaldo): «Ánimo», «hacerse daño» indican Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-072,Dermatología,Revisión humana,"Respaldo (modo respaldo): «dermatitis» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-073,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-074,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-075,Traumatología,Revisión humana,"Respaldo (modo respaldo): «Esguince», «tobillo» indican Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-076,Traumatología,Revisión humana,"Respaldo (modo respaldo): «rodilla», «menisco» indican Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-077,Cardiología,Urgente,Respaldo (modo respaldo): «torácico» indica Cardiología; «opresivo» indica Urgente.,baja
+DER-078,Cardiología,Revisión humana,"Respaldo (modo respaldo): «Soplo», «cardíaco» indican Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-079,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-080,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «colonoscopía» indica Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-081,Traumatología,Revisión humana,"Respaldo (modo respaldo): «codo» indica Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-082,Cardiología,Urgente,"Respaldo (modo respaldo): «Desmayo», «palpitaciones», «infarto» indican Cardiología; «Desmayo» indica Urgente.",baja
+DER-083,Traumatología,Revisión humana,"Respaldo (modo respaldo): «rodilla» indica Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-084,Traumatología,Urgente,Respaldo (modo respaldo): «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-085,Salud mental,Revisión humana,"Respaldo (modo respaldo): «angustia» indica Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-086,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «Vómitos», «abdominal» indican Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-087,Gastroenterología,Preferente,Respaldo (modo respaldo): «abdominal» indica Gastroenterología; «baja de peso» indica Preferente.,baja
+DER-088,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Psoriasis» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-089,Traumatología,Urgente,Respaldo (modo respaldo): «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-090,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Lunar» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-091,Cardiología,Revisión humana,"Respaldo (modo respaldo): «Soplo», «cardíaco» indican Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-092,Cardiología,Revisión humana,"Respaldo (modo respaldo): «Hipertensión» indica Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-093,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-094,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Verrugas» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-095,Salud mental,Revisión humana,"Respaldo (modo respaldo): «quitarse la vida» indica Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-096,Traumatología,Urgente,Respaldo (modo respaldo): «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-097,Traumatología,Revisión humana,"Respaldo (modo respaldo): «codo» indica Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-098,Traumatología,Urgente,Respaldo (modo respaldo): «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-099,Gastroenterología,Preferente,"Respaldo (modo respaldo): «Reflujo», «vómitos» indican Gastroenterología; «baja de peso» indica Preferente.",baja
+DER-100,Cardiología,Urgente,"Respaldo (modo respaldo): «palpitaciones», «desmayos», «electrocardiograma» indican Cardiología; «desmayos» indica Urgente.",baja
+DER-101,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-102,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-103,Salud mental,Revisión humana,"Respaldo (modo respaldo): «Ánimo», «hacerse daño» indican Salud mental; sin términos de urgencia, pasa a revisión humana.",baja
+DER-104,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Psoriasis» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-105,Cardiología,Revisión humana,"Respaldo (modo respaldo): «Hipertensión» indica Cardiología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-106,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-107,Traumatología,Preferente,Respaldo (modo respaldo): «hombro» indica Traumatología; «persistente» indica Preferente.,baja
+DER-108,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Acné» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-109,Dermatología,Revisión humana,"Respaldo (modo respaldo): «Lunar» indica Dermatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-110,Gastroenterología,Preferente,Respaldo (modo respaldo): «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-111,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-112,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-113,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «colonoscopía» indica Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-114,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+DER-115,Cardiología,Urgente,"Respaldo (modo respaldo): «palpitaciones», «desmayos», «electrocardiograma» indican Cardiología; «desmayos» indica Urgente.",baja
+DER-116,Gastroenterología,Preferente,"Respaldo (modo respaldo): «Reflujo», «vómitos» indican Gastroenterología; «baja de peso» indica Preferente.",baja
+DER-117,Gastroenterología,Revisión humana,"Respaldo (modo respaldo): «colon» indica Gastroenterología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-118,Dermatología,Urgente,"Respaldo (modo respaldo): «Erupción», «ampollas» indican Dermatología; «ampollas» indica Urgente.",baja
+DER-119,Traumatología,Revisión humana,"Respaldo (modo respaldo): «Esguince», «tobillo» indican Traumatología; sin términos de urgencia, pasa a revisión humana.",baja
+DER-120,Cardiología,Revisión humana,"Respaldo (modo respaldo): «Hipertensión» indica Cardiología; sin términos de urgencia, pasa a revisión humana.",baja

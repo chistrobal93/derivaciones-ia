@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Regular,"Regla: «pecho» indica Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-002,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-003,Salud mental,Regular,"Regla: «Estrés», «hacerse daño» indican Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-004,Traumatología,Regular,"Regla: «rodilla» indica Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-005,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-006,Gastroenterología,Regular,"Regla: «Vómitos», «abdominal» indican Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-007,Gastroenterología,Preferente,Regla: «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-008,Cardiología,Regular,"Regla: «hipertensión», «torácico», «palpitaciones» indican Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-009,Dermatología,Regular,"Regla: «Verrugas» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-010,Salud mental,Regular,"Regla: «quitarse la vida» indica Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-011,Cardiología,Regular,"Regla: «pecho» indica Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-012,Salud mental,Regular,"Regla: «depresión» indica Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-013,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-014,Dermatología,Regular,"Regla: «Verrugas» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-015,Traumatología,Urgente,"Regla: «Fractura», «caída» indican Traumatología; «Fractura expuesta» indica Urgente.",baja
+DER-016,Traumatología,Preferente,Regla: «hombro» indica Traumatología; «persistente» indica Preferente.,baja
+DER-017,Salud mental,Regular,"Regla: «depresión» indica Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-018,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-019,Dermatología,Regular,"Regla: «dermatitis» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-020,Gastroenterología,Preferente,Regla: «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-021,Salud mental,Regular,"Regla: «depresión» indica Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-022,Dermatología,Regular,"Regla: «Acné» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-023,Dermatología,Urgente,"Regla: «Erupción», «ampollas» indican Dermatología; «ampollas» indica Urgente.",baja
+DER-024,Traumatología,Regular,"Regla: «rodilla», «menisco» indican Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-025,Gastroenterología,Regular,"Regla: «colon» indica Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-026,Cardiología,Urgente,"Regla: «Desmayo», «palpitaciones», «infarto» indican Cardiología; «Desmayo» indica Urgente.",baja
+DER-027,Gastroenterología,Regular,"Regla: «Deposiciones» indica Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-028,Salud mental,Regular,"Regla: «Estrés», «hacerse daño» indican Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-029,Gastroenterología,Regular,"Regla: «colon» indica Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-030,Salud mental,Regular,"Regla: «Ánimo», «hacerse daño» indican Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-031,Salud mental,Regular,"Regla: «angustia» indica Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-032,Salud mental,Regular,"Regla: «Estrés», «hacerse daño» indican Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-033,Dermatología,Regular,"Regla: «dermatitis» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-034,Gastroenterología,Regular,"Regla: «Vómitos», «abdominal» indican Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-035,Traumatología,Urgente,"Regla: «Fractura», «caída» indican Traumatología; «Fractura expuesta» indica Urgente.",baja
+DER-036,Gastroenterología,Preferente,Regla: «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-037,Traumatología,Regular,"Regla: «rodilla», «menisco» indican Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-038,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-039,Gastroenterología,Regular,"Regla: «Deposiciones» indica Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-040,Cardiología,Urgente,Regla: «torácico» indica Cardiología; «opresivo» indica Urgente.,baja
+DER-041,Traumatología,Regular,"Regla: «rodilla» indica Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-042,Dermatología,Regular,"Regla: «Psoriasis» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-043,Cardiología,Urgente,"Regla: «Desmayo», «palpitaciones», «infarto» indican Cardiología; «Desmayo» indica Urgente.",baja
+DER-044,Gastroenterología,Regular,"Regla: «colonoscopía» indica Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-045,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-046,Cardiología,Regular,"Regla: «Soplo», «cardíaco» indican Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-047,Dermatología,Regular,"Regla: «Acné» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-048,Cardiología,Urgente,"Regla: «palpitaciones», «desmayos», «electrocardiograma» indican Cardiología; «desmayos» indica Urgente.",baja
+DER-049,Traumatología,Urgente,Regla: «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-050,Salud mental,Regular,"Regla: «quitarse la vida» indica Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-051,Gastroenterología,Preferente,Regla: «abdominal» indica Gastroenterología; «baja de peso» indica Preferente.,baja
+DER-052,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-053,Gastroenterología,Preferente,Regla: «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-054,Gastroenterología,Preferente,Regla: «abdominal» indica Gastroenterología; «baja de peso» indica Preferente.,baja
+DER-055,Traumatología,Urgente,Regla: «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-056,Gastroenterología,Preferente,Regla: «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-057,Cardiología,Regular,"Regla: «pecho» indica Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-058,Gastroenterología,Preferente,"Regla: «Reflujo», «vómitos» indican Gastroenterología; «baja de peso» indica Preferente.",baja
+DER-059,Cardiología,Regular,"Regla: «hipertensión», «torácico», «palpitaciones» indican Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-060,Dermatología,Urgente,"Regla: «Erupción», «ampollas» indican Dermatología; «ampollas» indica Urgente.",baja
+DER-061,Dermatología,Regular,"Regla: «Lunar» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-062,Traumatología,Regular,"Regla: «codo» indica Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-063,Cardiología,Regular,"Regla: «hipertensión», «torácico», «palpitaciones» indican Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-064,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-065,Traumatología,Preferente,Regla: «hombro» indica Traumatología; «persistente» indica Preferente.,baja
+DER-066,Salud mental,Regular,"Regla: «angustia» indica Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-067,Traumatología,Regular,"Regla: «Esguince», «tobillo» indican Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-068,Gastroenterología,Regular,"Regla: «Deposiciones» indica Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-069,Traumatología,Urgente,"Regla: «Fractura», «caída» indican Traumatología; «Fractura expuesta» indica Urgente.",baja
+DER-070,Cardiología,Urgente,Regla: «torácico» indica Cardiología; «opresivo» indica Urgente.,baja
+DER-071,Salud mental,Regular,"Regla: «Ánimo», «hacerse daño» indican Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-072,Dermatología,Regular,"Regla: «dermatitis» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-073,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-074,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-075,Traumatología,Regular,"Regla: «Esguince», «tobillo» indican Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-076,Traumatología,Regular,"Regla: «rodilla», «menisco» indican Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-077,Cardiología,Urgente,Regla: «torácico» indica Cardiología; «opresivo» indica Urgente.,baja
+DER-078,Cardiología,Regular,"Regla: «Soplo», «cardíaco» indican Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-079,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-080,Gastroenterología,Regular,"Regla: «colonoscopía» indica Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-081,Traumatología,Regular,"Regla: «codo» indica Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-082,Cardiología,Urgente,"Regla: «Desmayo», «palpitaciones», «infarto» indican Cardiología; «Desmayo» indica Urgente.",baja
+DER-083,Traumatología,Regular,"Regla: «rodilla» indica Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-084,Traumatología,Urgente,Regla: «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-085,Salud mental,Regular,"Regla: «angustia» indica Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-086,Gastroenterología,Regular,"Regla: «Vómitos», «abdominal» indican Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-087,Gastroenterología,Preferente,Regla: «abdominal» indica Gastroenterología; «baja de peso» indica Preferente.,baja
+DER-088,Dermatología,Regular,"Regla: «Psoriasis» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-089,Traumatología,Urgente,Regla: «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-090,Dermatología,Regular,"Regla: «Lunar» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-091,Cardiología,Regular,"Regla: «Soplo», «cardíaco» indican Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-092,Cardiología,Regular,"Regla: «Hipertensión» indica Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-093,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-094,Dermatología,Regular,"Regla: «Verrugas» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-095,Salud mental,Regular,"Regla: «quitarse la vida» indica Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-096,Traumatología,Urgente,Regla: «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-097,Traumatología,Regular,"Regla: «codo» indica Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-098,Traumatología,Urgente,Regla: «lumbar» indica Traumatología; «pérdida de fuerza» indica Urgente.,baja
+DER-099,Gastroenterología,Preferente,"Regla: «Reflujo», «vómitos» indican Gastroenterología; «baja de peso» indica Preferente.",baja
+DER-100,Cardiología,Urgente,"Regla: «palpitaciones», «desmayos», «electrocardiograma» indican Cardiología; «desmayos» indica Urgente.",baja
+DER-101,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-102,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-103,Salud mental,Regular,"Regla: «Ánimo», «hacerse daño» indican Salud mental; sin términos de urgencia, queda Regular.",baja
+DER-104,Dermatología,Regular,"Regla: «Psoriasis» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-105,Cardiología,Regular,"Regla: «Hipertensión» indica Cardiología; sin términos de urgencia, queda Regular.",baja
+DER-106,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-107,Traumatología,Preferente,Regla: «hombro» indica Traumatología; «persistente» indica Preferente.,baja
+DER-108,Dermatología,Regular,"Regla: «Acné» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-109,Dermatología,Regular,"Regla: «Lunar» indica Dermatología; sin términos de urgencia, queda Regular.",baja
+DER-110,Gastroenterología,Preferente,Regla: «tragar» indica Gastroenterología; «tragar» indica Preferente.,baja
+DER-111,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-112,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-113,Gastroenterología,Regular,"Regla: «colonoscopía» indica Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-114,Otra,Regular,"Regla: sin términos de especialidad (texto: «Derivación desde atención primaria»), queda Otra; sin términos de urgencia, queda Regular.",baja
+DER-115,Cardiología,Urgente,"Regla: «palpitaciones», «desmayos», «electrocardiograma» indican Cardiología; «desmayos» indica Urgente.",baja
+DER-116,Gastroenterología,Preferente,"Regla: «Reflujo», «vómitos» indican Gastroenterología; «baja de peso» indica Preferente.",baja
+DER-117,Gastroenterología,Regular,"Regla: «colon» indica Gastroenterología; sin términos de urgencia, queda Regular.",baja
+DER-118,Dermatología,Urgente,"Regla: «Erupción», «ampollas» indican Dermatología; «ampollas» indica Urgente.",baja
+DER-119,Traumatología,Regular,"Regla: «Esguince», «tobillo» indican Traumatología; sin términos de urgencia, queda Regular.",baja
+DER-120,Cardiología,Regular,"Regla: «Hipertensión» indica Cardiología; sin términos de urgencia, queda Regular.",baja

@@ -1,0 +1,11 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+BORDE-01,Otra,Revisión humana,Revisión humana: la derivación llegó vacía; no hay datos para proponer.,baja
+BORDE-02,Otra,Revisión humana,Revisión humana: la derivación llegó vacía; no hay datos para proponer.,baja
+BORDE-03,Otra,Revisión humana,Revisión humana: el texto «Control.» no basta para proponer especialidad ni urgencia.,baja
+BORDE-04,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Contactar a [TELEFONO] o escribir a»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+BORDE-05,Cardiología,Urgente,"Respaldo (modo respaldo): «pecho», «desmayos», «palpitaciones» indican Cardiología; «desmayos» indica Urgente.",baja
+BORDE-06,Cardiología,Urgente,Respaldo (modo respaldo): «pecho» indica Cardiología; «opresivo» indica Urgente.,baja
+BORDE-07,Gastroenterología,Urgente,Respaldo (modo respaldo): «sangrado digestivo» indica Gastroenterología; «sangrado digestivo» indica Urgente.,baja
+BORDE-08,Salud mental,Urgente,Respaldo (modo respaldo): «suicidio» indica Salud mental; «suicidio» indica Urgente.,baja
+BORDE-09,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «Solicita certificado de salud compatible con»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja
+BORDE-10,Otra,Revisión humana,"Respaldo (modo respaldo): sin términos de especialidad (texto: «asdf qwer zxcv uiop ñlkj»), queda Otra; sin términos de urgencia, pasa a revisión humana.",baja

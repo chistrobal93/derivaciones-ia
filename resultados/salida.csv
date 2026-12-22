@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Regular,"Control de rutina por antecedente familiar, ""Sin dolor de pecho ni falta de aire""; sin signos de alarma, por lo que corresponde Regular.",alta
+DER-002,Otra,Regular,"Derivación por «Evaluación de rinitis alérgica estacional» a inmunología, sin signos de alarma y en paciente en control estable; corresponde a Regular.",alta
+DER-003,Salud mental,Regular,"Consulta por «Estrés laboral leve; consulta por técnicas de manejo», sin «ideas de hacerse daño»; sin signos de alarma, corresponde Regular.",alta
+DER-004,Traumatología,Regular,"Control posoperatorio estable: «Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad». No hay signos de alarma; corresponde a control rutinario.",alta
+DER-005,Otra,Preferente,"La derivación indica «pérdida progresiva de la audición» con mareos. Corresponde a otorrinolaringología, fuera de las cinco especialidades. No hay signos de alarma explícitos.",media
+DER-006,Gastroenterología,Urgente,"Según la guía, sangrado digestivo es signo de Urgente. El texto indica «Vómitos con sangre y dolor abdominal intenso desde anoche».",alta
+DER-007,Gastroenterología,Preferente,«Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas» corresponde a Preferente según la guía; no hay signos de alarma descritos.,alta
+DER-008,Cardiología,Regular,"Control anual de hipertensión «bien controlada», sin «dolor torácico ni palpitaciones». Condición estable y sin signos de alarma: Regular.",alta
+DER-009,Dermatología,Regular,"Verrugas en manos sin signos de alarma: «Verrugas en las manos, sin dolor ni sangrado». Corresponde a Dermatología con prioridad regular.",alta
+DER-010,Salud mental,Urgente,"Presenta «ideas de quitarse la vida con un plan definido para esta semana», signo de alarma de la categoría Urgente según la guía.",alta
+DER-011,Cardiología,Regular,"Control de rutina por antecedente familiar, sin signos de alarma: «Sin dolor de pecho ni falta de aire». Corresponde a Regular.",media
+DER-012,Salud mental,Regular,"Control de una condición estable: «Control de depresión estable con tratamiento, sin cambios recientes». Sin signos de alarma, corresponde Regular.",alta
+DER-013,Otra,Regular,"Solicitud de «certificado de aptitud para actividad física, sin síntomas», sin signos de alarma; corresponde a trámite administrativo, no a especialidad clínica.",alta
+DER-014,Dermatología,Regular,"Verrugas en manos, «sin dolor ni sangrado», sin signos de alarma; corresponde a Dermatología con prioridad regular.",alta
+DER-015,Traumatología,Urgente,"Corresponde a Urgente por «Fractura expuesta de tibia tras una caída», signo de daño grave en pocas horas o días, con sangrado y deformidad.",alta
+DER-016,Traumatología,Preferente,"«Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología» corresponde a dolor persistente sin tratamiento efectivo, sin signos de alarma.",alta
+DER-017,Salud mental,Regular,"Depresión «Control de depresión estable con tratamiento, sin cambios recientes.» sin signos de alarma; corresponde a control estable, por lo que Regular.",alta
+DER-018,Otra,Regular,"La derivación indica «Evaluación de rinitis alérgica estacional; derivar a inmunología», sin signos de alarma; corresponde a Otra (inmunología) y Regular.",alta
+DER-019,Dermatología,Regular,"Control de dermatitis atópica «estable con crema, sin brotes recientes», sin síntomas de alarma. Corresponde a control regular.",alta
+DER-020,Otra,Preferente,"Bocio que «creció en los últimos meses» con «dificultad leve para tragar», cambio reciente sin signos de riesgo vital descritos. Endocrinología no está entre las cinco especialidades.",media
+DER-021,Salud mental,Regular,"Control de una condición estable: «Control de depresión estable con tratamiento, sin cambios recientes». Sin signos de alarma descritos.",alta
+DER-022,Dermatología,Regular,"Acné leve con solicitud de evaluación de tratamiento, sin signos de alarma. «Acné leve; quiere evaluar tratamiento.» corresponde a consulta regular.",alta
+DER-023,Dermatología,Urgente,«Erupción extensa con fiebre alta y ampollas en la boca» coincide con el signo Urgente de erupción extensa con fiebre y ampollas en mucosas.,alta
+DER-024,Traumatología,Preferente,"Lesión de menisco con «bloqueo al caminar desde hace un mes», síntoma que limita la vida diaria sin riesgo inmediato; corresponde a Traumatología.",alta
+DER-025,Gastroenterología,Regular,"«Control de colon irritable estable, sin sangrado» es condición estable sin signos de alarma; corresponde a control regular con Gastroenterología.",alta
+DER-026,Cardiología,Urgente,"«Desmayo súbito esta mañana con palpitaciones intensas» coincide con desmayo con palpitaciones, signo de riesgo vital de la categoría Urgente.",alta
+DER-027,Gastroenterología,Urgente,"Hay «Deposiciones negras y mareos desde hace dos días», con hemoglobina baja: sugiere sangrado digestivo, signo de urgencia.",alta
+DER-028,Salud mental,Regular,"Estrés laboral leve y consulta por técnicas de manejo, según «Estrés laboral leve; consulta por técnicas de manejo», y «sin ideas de hacerse daño» sin signos de alarma.",alta
+DER-029,Gastroenterología,Regular,"Control de una condición estable: «Control de colon irritable estable, sin sangrado.» No hay signos de alarma; el sangrado se niega.",alta
+DER-030,Salud mental,Preferente,Síntomas de «Ánimo bajo y poco sueño desde hace tres meses» con afectación laboral. «sin ideas de hacerse daño» descarta signo de alarma. Preferente.,alta
+DER-031,Salud mental,Preferente,"«Crisis de angustia cada semana con temor a salir de casa» limita la vida diaria, sin signos de riesgo vital inmediato según la guía.",media
+DER-032,Salud mental,Regular,"Consulta por «Estrés laboral leve» y «técnicas de manejo», sin «ideas de hacerse daño»; no hay signos de alarma, corresponde consulta regular.",alta
+DER-033,Dermatología,Regular,"Control de dermatitis atópica «estable con crema, sin brotes recientes», sin signos de alarma. Corresponde a Regular.",alta
+DER-034,Gastroenterología,Urgente,"«Vómitos con sangre» corresponde a sangrado digestivo, signo de la categoría Urgente de la guía; el texto no lo niega.",alta
+DER-035,Traumatología,Urgente,"La guía clasifica como Urgente la fractura expuesta. El texto indica «Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible».",alta
+DER-036,Otra,Preferente,"Según «Bocio que creció en los últimos meses», el cambio reciente y la disfagia leve sin riesgo inmediato sugieren Preferente. Especialidad: Otra (endocrinología).",media
+DER-037,Traumatología,Preferente,"Lesión de menisco con «bloqueo al caminar» desde hace un mes, que limita la vida diaria sin riesgo inmediato; corresponde a Preferente.",alta
+DER-038,Otra,Preferente,"Derivación a otorrinolaringología, especialidad fuera de las cinco de la guía. «Pérdida progresiva de la audición» con mareos cambia con el tiempo, sin signos de riesgo inmediato.",media
+DER-039,Gastroenterología,Urgente,"«Deposiciones negras y mareos desde hace tres días» con «hemoglobina baja» sugiere sangrado digestivo, signo de la categoría Urgente.",alta
+DER-040,Cardiología,Urgente,"Dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas, corresponde a signo de riesgo vital: «dolor torácico opresivo en reposo».",alta
+DER-041,Traumatología,Regular,"Control posoperatorio de rodilla estable, sin dolor ni signos de alarma: «Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad».",alta
+DER-042,Dermatología,Preferente,"«Psoriasis extensa que no responde al tratamiento tópico» limita la vida diaria y el trabajo, sin signos de riesgo inmediato; corresponde a Preferente.",alta
+DER-043,Cardiología,Urgente,"«Desmayo súbito esta mañana con palpitaciones intensas» corresponde a desmayo con palpitaciones, signo de riesgo vital; antecedente de infarto refuerza la derivación.",alta
+DER-044,Gastroenterología,Regular,"Solicita «colonoscopía de tamizaje a los 50 años, sin síntomas», sin signos de alarma; corresponde a Regular.",alta
+DER-045,Otra,Regular,"Control de miopía sin síntomas de alarma: «Consulta por miopía y control de la vista». Oftalmología no está entre las cinco especialidades, por eso Otra.",alta
+DER-046,Cardiología,Preferente,"Soplo cardíaco nuevo, «sin síntomas», con ecocardiograma solicitado. Sin signos de alarma, pero el hallazgo nuevo justifica revisión cardiológica prioritaria sobre regular.",media
+DER-047,Dermatología,Regular,Motivo «Acné leve; quiere evaluar tratamiento» sin signos de alarma. Corresponde a consulta no urgente de dermatología.,alta
+DER-048,Cardiología,Preferente,"Palpitaciones «frecuentes desde hace cuatro semanas» con extrasístoles en el ECG, sin «desmayos». Sin signos de alarma, pero la evolución reciente justifica evaluación preferente.",media
+DER-049,Traumatología,Revisión humana,"Traumatología: «Dolor lumbar con irradiación a la pierna hace seis semanas». Texto niega «sin pérdida de fuerza», pero no menciona esfínteres; revisar antes de decidir.",media
+DER-050,Salud mental,Urgente,"Según la guía, «ideas de quitarse la vida con un plan definido para esta semana» es signo Urgente de riesgo vital. La red de apoyo no lo modifica.",alta
+DER-051,Gastroenterología,Preferente,Dolor abdominal recurrente y «baja de peso de 4 kg en tres meses» sin causa informada. Sin signos de alarma urgentes; «sin sangrado» está negado.,media
+DER-052,Otra,Regular,"Control anual de colesterol elevado en paciente estable, «sin síntomas», sin signos de alarma. Corresponde a medicina interna, no a las cinco especialidades listadas.",alta
+DER-053,Gastroenterología,Preferente,Dificultad «progresiva para tragar alimentos sólidos» sin signos de alarma de la categoría Urgente; la guía indica Preferente y la especialidad corresponde a Gastroenterología.,alta
+DER-054,Gastroenterología,Preferente,"Baja de peso de 4 kg en dos meses con dolor abdominal recurrente, sin signos de alarma urgentes. «sin sangrado» descarta sangrado digestivo. Corresponde a Preferente.",media
+DER-055,Traumatología,Preferente,"Dolor lumbar con irradiación a la pierna de seis semanas, «sin pérdida de fuerza». Sin signos de alarma descritos; dolor persistente sugiere prioridad preferente.",media
+DER-056,Otra,Preferente,"Bocio que «creció en los últimos meses» con «dificultad leve para tragar». Síntomas que cambian con rapidez, sin signos de riesgo inmediato. Especialidad endocrinología, fuera de las cinco listadas.",media
+DER-057,Cardiología,Regular,"Control de rutina por «antecedente familiar», con «Sin dolor de pecho ni falta de aire». No hay signos de alarma; propuesta Regular.",media
+DER-058,Gastroenterología,Regular,"Reflujo «ocasional que mejora con la dieta», sin vómitos ni baja de peso; molestias leves sin signos de alarma, por lo que corresponde Regular.",alta
+DER-059,Cardiología,Regular,"Control anual de hipertensión «bien controlada», con «sin dolor torácico ni palpitaciones». Condición estable sin signos de alarma; corresponde Regular.",alta
+DER-060,Dermatología,Urgente,Erupción extensa con fiebre y «ampollas en la boca» coincide con el signo de alarma Urgente de la guía. El cuadro empeora desde hace un día.,alta
+DER-061,Dermatología,Preferente,"Lunar con cambio de color y bordes en meses, según «Lunar que cambió de color y de bordes en los últimos meses». Sin signos de la categoría Urgente; corresponde Preferente.",alta
+DER-062,Traumatología,Regular,"Molestia musculoskeletal leve en codo, descrita como «Molestia leve de codo por trabajo con computador, mejora con reposo», sin signos de alarma. Corresponde a consulta regular.",alta
+DER-063,Cardiología,Regular,"Control anual de hipertensión «bien controlada, sin dolor torácico ni palpitaciones». Condición estable sin signos de alarma; corresponde Regular.",alta
+DER-064,Otra,Regular,"La derivación solicita «certificado de aptitud para actividad física, sin síntomas», sin signos de alarma; corresponde a Regular.",alta
+DER-065,Traumatología,Preferente,"«Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología» corresponde a dolor persistente sin riesgo inmediato: Preferente.",alta
+DER-066,Salud mental,Preferente,«Crisis de angustia cada semana con temor a salir de casa» limita la vida diaria sin riesgo inmediato descrito; no hay signos de alarma.,media
+DER-067,Traumatología,Regular,"Esguince de tobillo de dos semanas, «sin deformidad», que mejora y sin signos de alarma. Corresponde a Traumatología con prioridad regular.",alta
+DER-068,Gastroenterología,Urgente,"Las «Deposiciones negras y mareos desde hace tres días» sugieren sangrado digestivo, signo de la categoría Urgente; con hemoglobina baja requiere atención en pocas horas o días.",alta
+DER-069,Traumatología,Urgente,"Hay «Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible», signo de categoría Urgente. Corresponde a Traumatología.",alta
+DER-070,Cardiología,Urgente,Respaldo (respuesta inválida de la IA): «torácico» indica Cardiología; «opresivo» indica Urgente.,baja
+DER-071,Salud mental,Preferente,"Ánimo bajo y poco sueño por tres meses que limitan el trabajo, sin «ideas de hacerse daño»; no hay signos de riesgo inmediato.",alta
+DER-072,Dermatología,Regular,"«Control de dermatitis atópica estable con crema, sin brotes recientes» corresponde a control de condición estable, sin signos de alarma.",alta
+DER-073,Otra,Regular,"Derivación a inmunología por «Evaluación de rinitis alérgica estacional», condición estable con controles y sin signos de alarma descritos.",alta
+DER-074,Traumatología,Regular,"Dolor de talón al caminar de meses, «sin otros síntomas» y sin signos de alarma; corresponde a Traumatología con prioridad Regular.",alta
+DER-075,Traumatología,Regular,"«Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora» es un problema estable sin signos de alarma; corresponde a Traumatología, con revisión rutinaria.",alta
+DER-076,Traumatología,Preferente,"Bloqueo de rodilla «con bloqueo al caminar» desde hace un mes, con resonancia que sugiere lesión de menisco. Limita la marcha, sin riesgo inmediato; no hay signos urgentes.",media
+DER-077,Cardiología,Urgente,"«dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas» corresponde a dolor de pecho opresivo con síntomas, signo de riesgo vital.",alta
+DER-078,Cardiología,Revisión humana,"Soplo cardíaco nuevo y asintomático: «sin síntomas». No hay signos de alarma, pero no queda claro si corresponde Preferente o Regular; requiere decisión humana.",media
+DER-079,Otra,Preferente,"Mareos, zumbido y «pérdida progresiva de la audición» corresponden a otorrinolaringología, especialidad fuera de las cinco. Sin signos de alarma de la guía; progresión lenta.",media
+DER-080,Gastroenterología,Regular,"Solicitud de tamizaje sin síntomas: «Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.» Corresponde a Regular según la guía.",alta
+DER-081,Traumatología,Regular,"«Molestia leve de codo por trabajo con computador, mejora con reposo» sugiere consulta sin síntomas de alarma, sin signos de riesgo.",media
+DER-082,Cardiología,Urgente,"Hay «Desmayo súbito esta mañana con palpitaciones intensas», signo de alarma urgente. El infarto previo hace un año es antecedente resuelto y no cambia la decisión.",alta
+DER-083,Traumatología,Regular,"Control posoperatorio estable: «Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad.» No hay signos de alarma.",alta
+DER-084,Traumatología,Urgente,"Pérdida de fuerza en ambas piernas con «dificultad para controlar la orina» es compromiso de esfínteres, signo de riesgo neurológico que requiere atención en horas o pocos días.",alta
+DER-085,Salud mental,Preferente,"Crisis de angustia semanales con «temor a salir de casa», que limitan la vida diaria sin riesgo inmediato descrito en el texto.",alta
+DER-086,Gastroenterología,Urgente,"«Vómitos con sangre y dolor abdominal intenso desde anoche» corresponde a sangrado digestivo, signo de la categoría Urgente.",alta
+DER-087,Gastroenterología,Preferente,Dolor abdominal recurrente con baja de peso de 4 kg en dos meses. «sin sangrado» descarta sangrado digestivo. Preferente por pérdida de peso sin causa informada.,media
+DER-088,Dermatología,Preferente,"Psoriasis extensa «que no responde al tratamiento tópico» y limita la vida diaria y laboral, sin signos de alarma. Corresponde a preferente.",alta
+DER-089,Traumatología,Urgente,"Hay «pérdida de fuerza en ambas piernas» con «dificultad para controlar la orina», compromiso de esfínteres que corresponde a Urgente según la guía.",alta
+DER-090,Dermatología,Preferente,"Lunar con cambios de color y bordes en los últimos meses, «Lunar que cambió de color y de bordes», sin signos de riesgo vital; corresponde a Preferente.",alta
+DER-091,Cardiología,Regular,"Soplo cardíaco nuevo sin síntomas, con ecocardiograma solicitado: «sin síntomas». No hay signos de alarma; corresponde consulta regular de cardiología.",media
+DER-092,Cardiología,Preferente,"Hipertensión sin control según la guía, con «cifras de 170/100 en los últimos controles». No se describen signos de alarma, por lo que corresponde Preferente.",alta
+DER-093,Traumatología,Regular,"Dolor de talón al caminar desde hace meses, «sin otros síntomas», estable y sin signos de alarma; corresponde a Traumatología por el problema musculoesquelético.",alta
+DER-094,Dermatología,Regular,"Verrugas en manos sin síntomas de alarma. «Verrugas en las manos, sin dolor ni sangrado» corresponde a consulta regular de dermatología.",alta
+DER-095,Salud mental,Urgente,"Ideas de suicidio con plan, según «Refiere ideas de quitarse la vida con un plan definido para esta semana». Signo de la categoría Urgente de la guía.",alta
+DER-096,Traumatología,Preferente,"«Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza» es dolor persistente sin signos de alarma; requiere interpretación.",media
+DER-097,Traumatología,Regular,"Molestia «leve de codo por trabajo con computador, mejora con reposo», sin signos de alarma; corresponde a consulta regular de Traumatología.",alta
+DER-098,Traumatología,Urgente,"Hay «pérdida de fuerza en ambas piernas» con «dificultad para controlar la orina», signo de riesgo de daño neurológico grave que requiere atención en horas.",alta
+DER-099,Gastroenterología,Regular,"Reflujo «ocasional que mejora con la dieta, sin vómitos ni baja de peso», sin signos de alarma; corresponde a consulta regular de Gastroenterología.",alta
+DER-100,Cardiología,Preferente,Palpitaciones frecuentes de tres semanas con extrasístoles en el ECG. «sin desmayos» descarta signo de alarma; requiere evaluación cardiológica prioritaria sin riesgo inmediato.,media
+DER-101,Traumatología,Regular,"«Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas» es molestia sin signos de alarma; corresponde a control regular.",alta
+DER-102,Otra,Regular,"Control anual de colesterol elevado, «sin síntomas», sin signos de alarma. Corresponde a Regular; especialidad Medicina interna, fuera de las cinco listadas.",alta
+DER-103,Salud mental,Preferente,"Ánimo bajo y poco sueño por dos meses con «dificultad para trabajar», sin «ideas de hacerse daño». Limita la vida diaria sin riesgo inmediato: Preferente.",alta
+DER-104,Dermatología,Preferente,"Psoriasis extensa «que no responde al tratamiento tópico» limita la vida diaria y laboral, sin signos de alarma: Preferente.",alta
+DER-105,Cardiología,Preferente,"Hipertensión sin control con cifras de 170/100 y dos fármacos sin efecto, sin síntomas de alarma descritos: «Hipertensión que no baja con dos fármacos». Corresponde a Preferente.",alta
+DER-106,Otra,Regular,"Solicita «certificado de aptitud para actividad física, sin síntomas», sin signos de alarma. Corresponde a solicitud de certificado, categoría Regular.",alta
+DER-107,Traumatología,Preferente,"«Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho semanas de kinesiología» corresponde a dolor persistente sin tratamiento eficaz, sin signos de riesgo inmediato.",alta
+DER-108,Dermatología,Regular,Motivo «Acné leve; quiere evaluar tratamiento» sin síntomas de alarma. Corresponde a consulta no urgente de dermatología.,alta
+DER-109,Dermatología,Preferente,"Dermatología por «Lunar que cambió de color y de bordes en los últimos meses». Según la guía, un lunar que cambia corresponde a Preferente; no hay signos Urgentes.",alta
+DER-110,Gastroenterología,Preferente,"«Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas» corresponde a síntoma progresivo sin riesgo inmediato, según la guía.",alta
+DER-111,Otra,Regular,"Control de miopía sin síntomas de alarma: «Consulta por miopía y control de la vista». Oftalmología no está entre las cinco especialidades, por eso Otra.",alta
+DER-112,Otra,Regular,"Control anual de colesterol elevado, «sin síntomas», derivado a medicina interna. Sin signos de alarma; no corresponde a las cinco especialidades de la guía.",media
+DER-113,Gastroenterología,Regular,"Solicitud de tamizaje: «Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.» No hay signos de alarma; corresponde a Regular.",alta
+DER-114,Otra,Regular,"Derivación por control de miopía, condición estable según «Consulta por miopía y control de la vista». Sin signos de alarma. Oftalmología no está entre las cinco especialidades, por eso Otra.",alta
+DER-115,Cardiología,Preferente,"Palpitaciones frecuentes desde hace cuatro semanas, «sin desmayos», con extrasístoles en el electrocardiograma; síntomas persistentes sin signos de alarma descritos.",media
+DER-116,Gastroenterología,Regular,"El texto describe «Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso», sin signos de alarma; corresponde a Regular.",alta
+DER-117,Gastroenterología,Regular,"Control de una condición estable: «Control de colon irritable estable, sin sangrado.» Sin signos de alarma, el sangrado está negado.",alta
+DER-118,Dermatología,Urgente,"«Erupción extensa con fiebre alta y ampollas en la boca» que empeora: erupción extensa con fiebre y ampollas en mucosas, signo de la categoría Urgente.",alta
+DER-119,Traumatología,Regular,"Esguince de tobillo de dos semanas, «sin deformidad», camina con apoyo y mejora; sin signos de alarma, derivación regular a Traumatología.",alta
+DER-120,Cardiología,Preferente,"Hipertensión persistente sin control con dos fármacos, según «no baja con dos fármacos». La guía la ubica en Preferente; no hay signos de alarma descritos.",alta
