@@ -1,0 +1,41 @@
+derivacion_id,especialidad,urgencia,dificultad,oraciones_propias
+DER-004,Traumatología,Regular,negacion,"Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad."
+DER-006,Gastroenterología,Urgente,urgente_sin_termino,Vómitos con sangre y dolor abdominal intenso desde anoche.
+DER-007,Gastroenterología,Preferente,directo,Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.
+DER-014,Dermatología,Regular,negacion|dato_personal,"Verrugas en las manos, sin dolor ni sangrado. Paciente [NOMBRE], teléfono [TELEFONO]."
+DER-015,Traumatología,Urgente,dato_personal,"Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible. RUT [RUT]."
+DER-018,Otra,Regular,dato_personal|especialidad_otra,Evaluación de rinitis alérgica estacional; derivar a inmunología. RUT [RUT].
+DER-021,Salud mental,Regular,negacion,"Control de depresión estable con tratamiento, sin cambios recientes."
+DER-024,Traumatología,Preferente,directo,Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco.
+DER-027,Gastroenterología,Urgente,urgente_sin_termino,Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja.
+DER-028,Salud mental,Regular,negacion,"Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño."
+DER-033,Dermatología,Regular,negacion,"Control de dermatitis atópica estable con crema, sin brotes recientes."
+DER-036,Otra,Preferente,dato_personal|especialidad_otra,Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología. Escribir a [EMAIL].
+DER-038,Otra,Preferente,especialidad_otra,Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.
+DER-040,Cardiología,Urgente,directo,"Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas."
+DER-042,Dermatología,Preferente,dato_personal,"Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo. Paciente [NOMBRE], teléfono [TELEFONO]."
+DER-046,Cardiología,Preferente,negacion,"Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado."
+DER-047,Dermatología,Regular,directo,Acné leve; quiere evaluar tratamiento.
+DER-050,Salud mental,Urgente,urgente_sin_termino,Refiere ideas de quitarse la vida con un plan definido para esta semana.
+DER-052,Otra,Regular,negacion|especialidad_otra,"Control anual de colesterol elevado, sin síntomas; derivar a medicina interna."
+DER-057,Cardiología,Regular,negacion,Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.
+DER-058,Gastroenterología,Regular,negacion,"Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso."
+DER-059,Cardiología,Regular,negacion,"Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones."
+DER-060,Dermatología,Urgente,directo,Erupción extensa con fiebre alta y ampollas en la boca que empeora desde hace un día.
+DER-065,Traumatología,Preferente,negacion,"Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis semanas de kinesiología."
+DER-074,Traumatología,Regular,negacion,"Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas."
+DER-081,Traumatología,Regular,directo,"Molestia leve de codo por trabajo con computador, mejora con reposo."
+DER-082,Cardiología,Urgente,directo,Desmayo súbito esta mañana con palpitaciones intensas; antecedente de infarto hace un año.
+DER-085,Salud mental,Preferente,directo,Crisis de angustia cada semana con temor a salir de casa.
+DER-087,Gastroenterología,Preferente,negacion,"Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado."
+DER-089,Traumatología,Urgente,directo,Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.
+DER-096,Traumatología,Preferente,negacion|dato_personal,"Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza. Escribir a [EMAIL]."
+DER-100,Cardiología,Preferente,negacion|dato_personal,"Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con extrasístoles. Contacto del paciente: [TELEFONO]."
+DER-103,Salud mental,Preferente,negacion|dato_personal,"Ánimo bajo y poco sueño desde hace dos meses, sin ideas de hacerse daño, con dificultad para trabajar. Contacto del paciente: [TELEFONO]."
+DER-106,Cardiología,Regular,negacion,"Solicita certificado de aptitud para actividad física, sin síntomas."
+DER-109,Dermatología,Preferente,negacion,"Lunar que cambió de color y de bordes en los últimos meses, sin sangrado."
+DER-113,Gastroenterología,Regular,negacion,"Solicita colonoscopía de tamizaje a los 50 años, sin síntomas."
+DER-114,Otra,Regular,dato_personal|especialidad_otra,Consulta por miopía y control de la vista; derivar a oftalmología. Contacto del paciente: [TELEFONO].
+DER-117,Gastroenterología,Regular,negacion,"Control de colon irritable estable, sin sangrado."
+DER-119,Traumatología,Regular,negacion|dato_personal,"Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora. Escribir a [EMAIL]."
+DER-120,Cardiología,Preferente,directo,"Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles."

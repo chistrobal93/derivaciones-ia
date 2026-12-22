@@ -1,0 +1,41 @@
+derivacion_id,dificultad,nota
+DER-004,directo,"Revisión manual: se quitó «negacion»; «sin dolor» no niega un signo de la guía."
+DER-006,urgente_sin_termino,
+DER-007,directo,
+DER-014,dato_personal,"Revisión manual: se quitó «negacion»; «sin dolor ni sangrado» de una verruga no niega un signo de la guía."
+DER-015,dato_personal,
+DER-018,dato_personal|especialidad_otra,
+DER-021,directo,"Revisión manual: se quitó «negacion»; «sin cambios recientes» no es un síntoma."
+DER-024,directo,
+DER-027,urgente_sin_termino,
+DER-028,negacion,
+DER-033,directo,"Revisión manual: se quitó «negacion»; «sin brotes recientes» no niega un signo de la guía."
+DER-036,dato_personal|especialidad_otra,
+DER-038,especialidad_otra,
+DER-040,directo,
+DER-042,dato_personal,
+DER-046,directo,"Revisión manual: se quitó «negacion»; «sin síntomas» es genérico."
+DER-047,directo,
+DER-050,urgente_sin_termino,
+DER-052,especialidad_otra,"Revisión manual: se quitó «negacion»; «sin síntomas» es genérico."
+DER-057,negacion,
+DER-058,negacion,"La etiqueta trae señal de alarma «si» con urgencia Regular; se usa tal cual."
+DER-059,negacion,
+DER-060,directo,
+DER-065,directo,"Revisión manual: se quitó «negacion»; «sin mejoría» afirma que el dolor persiste."
+DER-074,directo,"Revisión manual: se quitó «negacion»; «sin otros síntomas» es genérico."
+DER-081,directo,
+DER-082,directo,
+DER-085,directo,
+DER-087,negacion,
+DER-089,directo,
+DER-096,negacion|dato_personal,
+DER-100,negacion|dato_personal,
+DER-103,negacion|dato_personal,
+DER-106,directo,"Revisión manual: se quitó «negacion»; «sin síntomas» es genérico."
+DER-109,directo,"Revisión manual: se quitó «negacion»; «sin sangrado» de un lunar no niega un signo de la guía."
+DER-113,directo,"Revisión manual: se quitó «negacion»; «sin síntomas» es genérico."
+DER-114,dato_personal|especialidad_otra,
+DER-117,negacion,
+DER-119,dato_personal,"Revisión manual: se quitó «negacion»; «sin deformidad» no niega un signo de la guía."
+DER-120,directo,
