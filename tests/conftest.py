@@ -5,6 +5,8 @@ from pathlib import Path
 
 import pytest
 
+from derivaciones.proveedores import RespuestaIA
+
 RAIZ = Path(__file__).resolve().parent.parent
 CREDENCIALES_DE_LOS_SDK = ["ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_BASE_URL", "OPENAI_API_KEY", "OPENAI_BASE_URL"]
 
@@ -53,3 +55,19 @@ def respuesta_valida(**cambios) -> str:
     }
     respuesta.update(cambios)
     return json.dumps(respuesta, ensure_ascii=False)
+
+
+class ProveedorFalso:
+    modelo = "modelo-falso"
+
+    def __init__(self, *respuestas: str | Exception) -> None:
+        self.respuestas = list(respuestas)
+        self.llamadas = []
+
+    def responder(self, texto_oculto: str, errores_previos: list[str]) -> RespuestaIA:
+        self.llamadas.append((texto_oculto, errores_previos))
+        siguiente = self.respuestas.pop(0)
+        if isinstance(siguiente, Exception):
+            raise siguiente
+
+        return RespuestaIA(siguiente, tokens_entrada=1000, tokens_salida=200, costo_usd=0.0002, modelo=self.modelo)
