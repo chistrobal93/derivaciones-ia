@@ -11,7 +11,7 @@ ANTES_DE_UN_NOMBRE = r"(?:[Pp]aciente|[Ss]r\.|[Ss]ra\.|[Ss]rta\.|[Dd]on|[Dd]oña
 
 # El orden importa: un RUT o un teléfono también calzan con «cifra de 8 dígitos o más».
 PATRONES = [
-    ("email", re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")),
+    ("email", re.compile(r"(?<![\w.+-])[\w.+-]+@[\w-]+(?:\.[\w-]+)+")),
     ("rut", re.compile(r"(?<![\w.])(?:\d{1,2}\.\d{3}\.\d{3}|\d{7,8})-[\dkK](?!\w)")),
     ("telefono", re.compile(r"(?<![\w+])(?:\+?56[\s.-]?\d(?:[\s.-]?\d){7,8}|[29][\s.-]?\d{4}[\s.-]?\d{4})(?!\d)")),
     ("numero", re.compile(r"(?<![\w.])\d{8,}(?!\w)")),
@@ -44,16 +44,17 @@ def ocultar_datos_personales(texto: str | None) -> TextoOculto:
     conteos = dict.fromkeys(TIPOS_DE_DATO, 0)
     datos_originales = []
 
+    # Los nombres van primero: así una cifra pegada a un nombre queda suelta y la reconoce su patrón.
+    nombres = [coincidencia.group("nombre") for coincidencia in PATRON_DE_NOMBRE.finditer(texto_oculto)]
+    texto_oculto = PATRON_DE_NOMBRE.sub(rf"\g<antes>{marca('nombre')}", texto_oculto)
+    conteos["nombre"] = len(nombres)
+    datos_originales.extend(nombres)
+
     for tipo, patron in PATRONES:
         encontrados = patron.findall(texto_oculto)
         texto_oculto = patron.sub(marca(tipo), texto_oculto)
         conteos[tipo] = len(encontrados)
         datos_originales.extend(encontrados)
-
-    nombres = [coincidencia.group("nombre") for coincidencia in PATRON_DE_NOMBRE.finditer(texto_oculto)]
-    texto_oculto = PATRON_DE_NOMBRE.sub(rf"\g<antes>{marca('nombre')}", texto_oculto)
-    conteos["nombre"] = len(nombres)
-    datos_originales.extend(nombres)
 
     return TextoOculto(texto_oculto, conteos, datos_originales)
 

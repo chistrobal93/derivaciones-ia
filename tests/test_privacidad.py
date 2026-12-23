@@ -46,3 +46,10 @@ def test_no_toca_los_datos_clinicos():
 def test_detecta_un_dato_personal_conocido_aunque_no_tenga_forma_de_dato():
     assert contiene_datos_personales("La acompaña su hija Catalina.", datos_originales=["Catalina"])
     assert not contiene_datos_personales("Dolor de rodilla al subir escaleras.")
+
+
+def test_no_deja_restos_cuando_un_dato_va_pegado_a_un_nombre():
+    oculto = ocultar_datos_personales("Paciente Ana López12345678 con dolor; Sra. Ana Rojas912345678 llamar.")
+
+    assert oculto.texto == "Paciente [NOMBRE][NUMERO] con dolor; Sra. [NOMBRE][TELEFONO] llamar."
+    assert not contiene_datos_personales(oculto.texto)
