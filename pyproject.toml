@@ -32,7 +32,7 @@ derivaciones = "derivaciones.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-derivaciones = ["web/*"]
+derivaciones = ["web/*", "web/fuentes/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

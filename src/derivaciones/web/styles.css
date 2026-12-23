@@ -1,15 +1,27 @@
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("fuentes/montserrat-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
-  --fondo: #eef2f5;
+  --fondo: #ffffff;
   --superficie: #ffffff;
-  --superficie-suave: #f6f8fa;
-  --tinta: #13233a;
-  --tinta-suave: #4a5a6e;
-  --borde: #d5dde6;
-  --borde-fuerte: #b5c1ce;
-  --acento: #0b6e68;
-  --acento-oscuro: #085550;
-  --acento-tenue: #e3f1ef;
-  --foco: #1a7fd4;
+  --superficie-suave: #faf7fb;
+  --franja: #f8f2fa;
+  --tinta: #1d1a24;
+  --tinta-suave: #5a5464;
+  --borde: #e4dde9;
+  --borde-fuerte: #c9bfd1;
+  --acento: #6a1f80;
+  --acento-oscuro: #551866;
+  --acento-tenue: #f3eaf7;
+  --azul: #1f5fcc;
+  --azul-tenue: #eef4ff;
+  --foco: #1f5fcc;
 
   --urgente: #a3201b;
   --urgente-fondo: #fdecea;
@@ -22,9 +34,9 @@
   --error: #a3201b;
   --error-fondo: #fdecea;
 
-  --radio: 8px;
-  --sombra: 0 1px 2px rgb(19 35 58 / 6%), 0 4px 12px rgb(19 35 58 / 6%);
-  --fuente: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radio: 10px;
+  --sombra: 0 1px 2px rgb(45 20 60 / 5%), 0 6px 16px rgb(45 20 60 / 5%);
+  --fuente: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 
   color-scheme: light;
@@ -78,10 +90,42 @@ code {
   white-space: nowrap;
 }
 
+.barra {
+  background: var(--franja);
+  border-bottom: 1px solid var(--borde);
+}
+
+.barra-contenido {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0.875rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.marca {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--acento);
+}
+
+.etiqueta-demo {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--acento);
+  background: var(--acento-tenue);
+  border: 1px solid #d9c3e3;
+  border-radius: 4px;
+  padding: 0.125rem 0.5rem;
+}
+
 .pagina {
   max-width: 72rem;
   margin: 0 auto;
-  padding: 3rem 1.5rem 2rem;
+  padding: 2.5rem 1.5rem 2rem;
 }
 
 .encabezado {
@@ -89,10 +133,12 @@ code {
 }
 
 h1 {
-  margin: 0 0 0.375rem;
-  font-size: 1.75rem;
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  font-weight: 700;
   line-height: 1.2;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
 }
 
 h2 {
@@ -119,13 +165,10 @@ h2 {
 }
 
 .selector {
-  display: inline-flex;
-  gap: 0.25rem;
-  padding: 0.25rem;
-  margin-bottom: 1rem;
-  background: var(--superficie-suave);
-  border: 1px solid var(--borde);
-  border-radius: var(--radio);
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--borde);
 }
 
 .selector button {
@@ -134,9 +177,10 @@ h2 {
   font-weight: 500;
   color: var(--tinta-suave);
   background: transparent;
-  border: 1px solid transparent;
-  border-radius: 6px;
-  padding: 0.375rem 0.875rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 0.5rem 0;
+  margin-bottom: -1px;
   cursor: pointer;
   transition: background-color 150ms ease-out, color 150ms ease-out;
 }
@@ -146,10 +190,9 @@ h2 {
 }
 
 .selector button[aria-selected="true"] {
-  color: var(--tinta);
-  background: var(--superficie);
-  border-color: var(--borde);
-  box-shadow: 0 1px 2px rgb(19 35 58 / 8%);
+  color: var(--acento);
+  font-weight: 600;
+  border-bottom-color: var(--acento);
 }
 
 .zona-archivo {
@@ -178,7 +221,8 @@ h2 {
 
 .zona-archivo.con-archivo {
   border-style: solid;
-  border-color: var(--acento);
+  border-color: var(--azul);
+  background: var(--azul-tenue);
 }
 
 .zona-archivo input {
@@ -192,7 +236,7 @@ h2 {
   flex: none;
   width: 2rem;
   height: 2rem;
-  color: var(--acento);
+  color: var(--azul);
 }
 
 .zona-texto {
@@ -315,8 +359,8 @@ textarea:focus-visible {
 
 .boton-principal:disabled {
   cursor: progress;
-  background: #5e9c97;
-  border-color: #5e9c97;
+  background: #9a72a8;
+  border-color: #9a72a8;
 }
 
 .boton-secundario {
@@ -422,7 +466,7 @@ td:first-child {
   white-space: nowrap;
   padding: 0.125rem 0.5rem;
   border: 1px solid currentColor;
-  border-radius: 999px;
+  border-radius: 4px;
 }
 
 .urgencia-urgente {
@@ -486,6 +530,14 @@ td:first-child {
 }
 
 @media (max-width: 40rem) {
+  .barra-contenido {
+    padding-inline: 1rem;
+  }
+
+  h1 {
+    font-size: 1.625rem;
+  }
+
   .pagina {
     padding: 2rem 1rem 1.5rem;
   }
