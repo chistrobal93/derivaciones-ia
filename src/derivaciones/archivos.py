@@ -11,7 +11,11 @@ class ErrorDeArchivo(ValueError):
 
 
 def leer_csv(ruta: Path) -> tuple[list[str], list[dict[str, str]]]:
-    contenido = ruta.read_text(encoding="utf-8-sig")
+    return leer_csv_de_texto(ruta.read_text(encoding="utf-8-sig"))
+
+
+def leer_csv_de_texto(contenido: str) -> tuple[list[str], list[dict[str, str]]]:
+    contenido = contenido.removeprefix("\ufeff")
     encabezado = contenido.split("\n", 1)[0]
     separador = ";" if encabezado.count(";") > encabezado.count(",") else ","
 
@@ -36,10 +40,14 @@ def _limpiar_fila(fila: dict) -> dict[str, str]:
 
 
 def leer_derivaciones(ruta: Path) -> tuple[list[str], list[dict[str, str]]]:
-    columnas, filas = leer_csv(ruta)
+    return leer_derivaciones_de_texto(ruta.read_text(encoding="utf-8-sig"), ruta.name)
+
+
+def leer_derivaciones_de_texto(contenido: str, nombre: str) -> tuple[list[str], list[dict[str, str]]]:
+    columnas, filas = leer_csv_de_texto(contenido)
 
     if "texto" not in columnas:
-        raise ErrorDeArchivo(f"{ruta.name}: falta la columna «texto».")
+        raise ErrorDeArchivo(f"{nombre}: falta la columna «texto».")
 
     if "derivacion_id" not in columnas:
         columnas = ["derivacion_id", *columnas]
