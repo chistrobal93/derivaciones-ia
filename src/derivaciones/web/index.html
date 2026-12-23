@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Derivaciones</title>
+  <meta name="description" content="Propone especialidad y urgencia para derivaciones médicas ficticias.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="pagina">
+    <header class="encabezado">
+      <h1>Derivaciones</h1>
+      <p class="bajada">Propone especialidad y urgencia para derivaciones médicas ficticias. Los teléfonos, correos, RUT y nombres se ocultan antes de enviar el texto a la IA.</p>
+    </header>
+
+    <section class="entrada" aria-labelledby="titulo-entrada">
+      <h2 id="titulo-entrada" class="visualmente-oculto">Datos de entrada</h2>
+
+      <div class="selector" role="tablist" aria-label="Tipo de entrada">
+        <button type="button" role="tab" id="pestana-csv" aria-controls="panel-csv" aria-selected="true">Subir CSV</button>
+        <button type="button" role="tab" id="pestana-texto" aria-controls="panel-texto" aria-selected="false" tabindex="-1">Pegar texto</button>
+      </div>
+
+      <form id="formulario" novalidate>
+        <div id="panel-csv" role="tabpanel" aria-labelledby="pestana-csv">
+          <label class="zona-archivo" id="zona-archivo" for="archivo">
+            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 17v-6"/><path d="m9.5 13.5 2.5-2.5 2.5 2.5"/></svg>
+            <span class="zona-texto">
+              <strong id="nombre-archivo">Elige un archivo CSV o arrástralo aquí</strong>
+              <span class="ayuda">Columna <code>texto</code> obligatoria y <code>derivacion_id</code> opcional. Hasta 10 filas.</span>
+            </span>
+            <input type="file" id="archivo" accept=".csv,text/csv">
+          </label>
+          <button type="button" class="enlace" id="descargar-plantilla">Descargar plantilla de ejemplo</button>
+        </div>
+
+        <div id="panel-texto" role="tabpanel" aria-labelledby="pestana-texto" hidden>
+          <label class="etiqueta" for="texto">Texto de la derivación</label>
+          <textarea id="texto" rows="5" maxlength="2000" placeholder="Ej.: Paciente con dolor torácico opresivo de 40 minutos, sudoración y náuseas."></textarea>
+          <div class="fila-ayuda">
+            <button type="button" class="enlace" id="usar-ejemplo">Usar un ejemplo</button>
+            <span class="contador" id="contador" aria-live="polite">0 / 2.000</span>
+          </div>
+        </div>
+
+        <div class="acciones">
+          <button type="submit" class="boton-principal" id="clasificar">Clasificar</button>
+          <p class="nota">Cada consulta usa Claude Haiku 5.5 y cuesta menos de un centavo de dólar.</p>
+        </div>
+      </form>
+
+      <div class="alerta" id="alerta" role="alert" hidden></div>
+    </section>
+
+    <section class="resultados" id="resultados" aria-labelledby="titulo-resultados" aria-busy="false">
+      <div class="resultados-cabecera">
+        <h2 id="titulo-resultados">Propuestas</h2>
+        <button type="button" class="boton-secundario" id="descargar-csv" hidden>Descargar CSV</button>
+      </div>
+      <p class="resumen" id="resumen">Aún no hay propuestas. Sube un CSV o pega un texto para ver la especialidad, la urgencia y el porqué de cada derivación.</p>
+
+      <div class="tabla-contenedor" id="tabla-contenedor" hidden>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Derivación</th>
+              <th scope="col">Urgencia</th>
+              <th scope="col">Especialidad</th>
+              <th scope="col" class="columna-explicacion">Explicación</th>
+              <th scope="col">Confianza</th>
+              <th scope="col">Origen</th>
+            </tr>
+          </thead>
+          <tbody id="filas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="pie">
+      <p>Demo de desafío técnico · Son propuestas: la decisión final la toma una persona.</p>
+    </footer>
+  </main>
+</body>
+</html>
